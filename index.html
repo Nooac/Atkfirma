@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATKFIRMA.TEST</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f5f7fa;
+}
+
+header {
+    background: linear-gradient(135deg, #0066cc, #003366);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+nav {
+    background: #002244;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #66b3ff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.section {
+    margin-bottom: 60px;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.contact {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+footer {
+    background: #002244;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.button {
+    display: inline-block;
+    background: #0066cc;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background: #004c99;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ATKFIRMA.TEST</h1>
+    <p>Luotettavat IT-palvelut yrityksille ja yksityisasiakkaille</p>
+    <a href="#yhteystiedot" class="button">Ota yhteyttä</a>
+</header>
+
+<nav>
+    <a href="#palvelut">Palvelut</a>
+    <a href="#meista">Meistä</a>
+    <a href="#yhteystiedot">Yhteystiedot</a>
+</nav>
+
+<div class="container">
+
+    <section id="palvelut" class="section">
+        <h2>Palvelumme</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Tietokonehuolto</h3>
+                <p>Korjaukset, päivitykset ja ylläpitopalvelut nopeasti ja ammattitaidolla.</p>
+            </div>
+
+            <div class="card">
+                <h3>Verkkoratkaisut</h3>
+                <p>Verkkosivut, verkkokaupat ja pilvipalvelut yritysten tarpeisiin.</p>
+            </div>
+
+            <div class="card">
+                <h3>Tietoturva</h3>
+                <p>Tietoturvakartoitukset, varmuuskopiointi ja suojausratkaisut.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="meista" class="section">
+        <h2>Meistä</h2>
+        <p style="text-align:center;">
+            ATKFIRMA.TEST tarjoaa laadukkaita IT-palveluja yrityksille ja yksityisasiakkaille.
+            Tavoitteenamme on auttaa asiakkaitamme hyödyntämään teknologiaa tehokkaasti,
+            turvallisesti ja kustannustehokkaasti.
+        </p>
+    </section>
+
+    <section id="yhteystiedot" class="section">
+        <h2>Yhteystiedot</h2>
+
+        <div class="contact">
+            <p><strong>ATKFIRMA.TEST</strong></p>
+            <p>Puhelin: 040 123 4567</p>
+            <p>Sähköposti: info@atkfirma.test</p>
+            <p>Osoite: Esimerkkikatu 1, 80100 Joensuu</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 ATKFIRMA.TEST - Kaikki oikeudet pidätetään</p>
+</footer>
+
+</body>
+</html>
